@@ -19,8 +19,8 @@
 
 ### 🔹 Programming & Query Languages
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-Beginner%20%7C%20Learning-blue?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-Advanced-003B57?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
 ### 🔹 Databases
