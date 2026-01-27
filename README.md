@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Rach 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=Junior+Data+Analyst;Computer+Systems+Engineering+Student;Data+Analysis+with+SQL+and+Python;Turning+Data+into+Business+Insights" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=Junior+Data+Analyst;Turning+Data+into+Business+Insights" alt="Typing SVG" />
 </p>
 
 ---
