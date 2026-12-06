@@ -63,7 +63,7 @@
 
 ### 🔹 Corporate Financial Performance & Statement Analysis (FY2020–FY2025) — Microsoft Corporation
 
-**Financial Reporting & Modeling Project | Advanced Excel, SEC 10-K Filings, P&L & Balance Sheet Analysis **
+**Financial Reporting & Modeling Project | Advanced Excel, SEC 10-K Filings, P&L & Balance Sheet Analysis**
 
 * Consolidated and validated 6 years of historical P&L, Balance Sheet, and Cash Flow data (FY2020–FY2025) from SEC 
 Form 10-K filings into a standardized, automated Excel reporting model covering $281.7B in FY2025 revenue (14.5% 5
