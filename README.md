@@ -65,15 +65,15 @@
 
 **Financial Reporting & Modeling Project | Advanced Excel, SEC 10-K Filings, P&L & Balance Sheet Analysis **
 
-*Consolidated and validated 6 years of historical P&L, Balance Sheet, and Cash Flow data (FY2020–FY2025) from SEC 
+* Consolidated and validated 6 years of historical P&L, Balance Sheet, and Cash Flow data (FY2020–FY2025) from SEC 
 Form 10-K filings into a standardized, automated Excel reporting model covering $281.7B in FY2025 revenue (14.5% 5
 year CAGR) and $101.8B in net income. 
-*Executed horizontal variance, vertical common-size, and business unit mix analyses across three operating segments—
+* Executed horizontal variance, vertical common-size, and business unit mix analyses across three operating segments—
 Intelligent Cloud ($106.3B, +21.1% YoY), Productivity and Business Processes ($120.8B), and More Personal 
 Computing ($54.6B)—to identify key revenue and margin drivers. 
-*Tracked working capital, capital expenditure allocation ($15.4B to $64.6B), and cash conversion performance, 
+* Tracked working capital, capital expenditure allocation ($15.4B to $64.6B), and cash conversion performance, 
 reconciling $136.2B in operating cash flow to $71.6B in Free Cash Flow (25.4% FCF margin).  
-*Built automated ratio diagnostics and executive summary tables tracking profitability, liquidity, and solvency trends, 
+* Built automated ratio diagnostics and executive summary tables tracking profitability, liquidity, and solvency trends, 
 documenting an 860 bps operating margin expansion (37.0% to 45.6%) and leverage reduction (0.54x to 0.13x Debt-to
 Equity). 
 
